@@ -29,15 +29,21 @@ Strength=30
 
 [NightColor]
 Active=true
+DayTemperature=6400
+NightTemperature=4000
 
 [Plugins]
 diminactiveEnabled=true
 poloniumEnabled=true
 
 [Script-polonium]
-IgnoreWindowClasses=krunner, yakuake, kded, polkit, plasmashell, xwaylandvideobridge, kwin_wayland, [Gg]odot.*, [Uu]nreal.*, [Uu]nity.*
+IgnoreWindowClasses=krunner, yakuake, kded, polkit, plasmashell, xwaylandvideobridge, kwin_wayland, [Gg]odot.*, [Uu]nreal.*, [Uu]nity.*, [Ss]team.*, steamwebhelper, steam_app_.*, .*[Pp]ersepolis.*, .*[Mm]r-?[Mm]ak.*, PacketTracer
 
 [Tiling][07db3f74-339a-4c91-8e83-76b2fbacafdb][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][07db3f74-339a-4c91-8e83-76b2fbacafdb][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
@@ -45,7 +51,15 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
+[Tiling][07db3f74-339a-4c91-8e83-76b2fbacafdb][7a9cc01d-bdb9-46d2-b508-a38e6b4de4cf]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
 [Tiling][2cc74f68-3853-462a-9811-805e81f4395b][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][2cc74f68-3853-462a-9811-805e81f4395b][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
@@ -57,11 +71,31 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 padding=1
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.5},{"width":0.5}]}
 
+[Tiling][2cc74f68-3853-462a-9811-805e81f4395b][7a9cc01d-bdb9-46d2-b508-a38e6b4de4cf]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
 [Tiling][2cc74f68-3853-462a-9811-805e81f4395b][fff087d6-8a34-449e-90fb-c8c4e99aeb86]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
+[Tiling][48a3b12d-0da1-42ac-bfca-7602bed81482][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][48a3b12d-0da1-42ac-bfca-7602bed81482][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][48a3b12d-0da1-42ac-bfca-7602bed81482][4d7e7aa4-4f9b-44ed-bec9-99d11c53195a]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
 [Tiling][60c1519c-f647-4fa7-8d4f-ffe9644afd9c][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][60c1519c-f647-4fa7-8d4f-ffe9644afd9c][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
@@ -69,7 +103,15 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
+[Tiling][60c1519c-f647-4fa7-8d4f-ffe9644afd9c][7a9cc01d-bdb9-46d2-b508-a38e6b4de4cf]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
 [Tiling][64bd93fb-179d-42fc-b0f6-e291245d95d1][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][64bd93fb-179d-42fc-b0f6-e291245d95d1][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
@@ -77,19 +119,39 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
+[Tiling][64bd93fb-179d-42fc-b0f6-e291245d95d1][7a9cc01d-bdb9-46d2-b508-a38e6b4de4cf]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
 [Tiling][660d0768-bf37-444a-a4a7-8ee34862d9da][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][660d0768-bf37-444a-a4a7-8ee34862d9da][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
 [Tiling][660d0768-bf37-444a-a4a7-8ee34862d9da][4d7e7aa4-4f9b-44ed-bec9-99d11c53195a]
 padding=4
-tiles={"layoutDirection":"horizontal","tiles":[{"width":0.5},{"width":0.5}]}
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][660d0768-bf37-444a-a4a7-8ee34862d9da][7a9cc01d-bdb9-46d2-b508-a38e6b4de4cf]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
 
 [Tiling][8b94883b-5fc5-420e-8c81-e87d0dcd9bea][]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
+[Tiling][8b94883b-5fc5-420e-8c81-e87d0dcd9bea][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
 [Tiling][8b94883b-5fc5-420e-8c81-e87d0dcd9bea][4d7e7aa4-4f9b-44ed-bec9-99d11c53195a]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.5},{"width":0.5}]}
+
+[Tiling][8b94883b-5fc5-420e-8c81-e87d0dcd9bea][7a9cc01d-bdb9-46d2-b508-a38e6b4de4cf]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
@@ -97,7 +159,15 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
+[Tiling][8dd9d9ed-e3ad-4df0-8c65-7bc65197f879][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
 [Tiling][8dd9d9ed-e3ad-4df0-8c65-7bc65197f879][4d7e7aa4-4f9b-44ed-bec9-99d11c53195a]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][8dd9d9ed-e3ad-4df0-8c65-7bc65197f879][7a9cc01d-bdb9-46d2-b508-a38e6b4de4cf]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
@@ -105,7 +175,15 @@ tiles={"layoutDirection":"horizontal","tiles":[]}
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
+[Tiling][e227c122-f589-4340-9037-76c424f3f198][2ce9d417-71f2-4131-ae0b-5cd9193844ef]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
 [Tiling][e227c122-f589-4340-9037-76c424f3f198][4d7e7aa4-4f9b-44ed-bec9-99d11c53195a]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[]}
+
+[Tiling][e227c122-f589-4340-9037-76c424f3f198][7a9cc01d-bdb9-46d2-b508-a38e6b4de4cf]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[]}
 
@@ -118,7 +196,7 @@ padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Xwayland]
-Scale=1.25
+Scale=1
 
 [org.kde.kdecoration2]
 NoPlugin[$d]

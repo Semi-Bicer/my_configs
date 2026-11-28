@@ -13,7 +13,9 @@ SlidePaths=/usr/share/wallpapers/
 [Containments][43]
 ItemGeometries-1920x1080=
 ItemGeometries-2048x1280=
+ItemGeometries-2560x1600=
 ItemGeometriesHorizontal=
+ItemGeometriesVertical=
 activityId=4d6e9d79-e68e-49fb-a8f2-657ac54c71d0
 formfactor=0
 immutability=1
@@ -27,14 +29,15 @@ DialogHeight=630
 DialogWidth=810
 
 [Containments][43][General]
-lastResolution=2048x1280
+lastResolution=2560x1600
 sortMode=-1
 
 [Containments][43][Wallpaper][org.kde.image][General]
-Image=file:///home/semidono/Resimler/walpaper/wallhaven-mdkv1m.jpg
+Image=file:///home/semidono/Resimler/walpaper/wallhaven-zm7pvo.jpg
 SlidePaths=/usr/share/wallpapers/
 
 [Containments][46]
+ItemGeometries-1280x720=
 ItemGeometries-1920x1080=
 ItemGeometriesHorizontal=
 activityId=4d6e9d79-e68e-49fb-a8f2-657ac54c71d0
@@ -46,7 +49,7 @@ plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
 [Containments][46][Wallpaper][org.kde.image][General]
-Image=file:///home/semidono/Resimler/walpaper/wallhaven-mdkv1m.jpg
+Image=file:///home/semidono/Resimler/walpaper/wallhaven-zm7pvo.jpg
 SlidePaths=/usr/share/wallpapers/
 
 [Containments][47]
@@ -213,6 +216,10 @@ plugin=org.kde.plasma.mediacontroller
 immutability=1
 plugin=org.kde.plasma.bluetooth
 
+[Containments][47][Applets][54][ConfigDialog]
+DialogHeight=1238
+DialogWidth=2040
+
 [Containments][47][Applets][54][General]
 extraItems=org.kde.kdeconnect,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.notifications,org.kde.plasma.keyboardindicator,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume
 knownItems=org.kde.kdeconnect,org.kde.plasma.bluetooth,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.notifications,org.kde.plasma.keyboardindicator,org.kde.plasma.weather,org.kde.kscreen,org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume
@@ -221,9 +228,13 @@ knownItems=org.kde.kdeconnect,org.kde.plasma.bluetooth,org.kde.plasma.cameraindi
 immutability=1
 plugin=org.kde.plasma.virtualdesktopbar
 
+[Containments][47][Applets][73]
+immutability=1
+plugin=cachybtw.keys
+
 [Containments][47][General]
-AppletOrder=72;49;50;51;52;53;54
+AppletOrder=72;49;50;51;52;53;73;54
 
 [ScreenMapping]
 itemsOnDisabledScreens=
-screenMapping=
+screenMapping=desktop:/brave-hnpfjngllnobngcgfapefoaidbinmjnm-Default.desktop,0,4d6e9d79-e68e-49fb-a8f2-657ac54c71d0

@@ -7,6 +7,10 @@ Switch to Last-Used Keyboard Layout=Meta+Alt+L,Meta+Alt+L,Switch to Last-Used Ke
 Switch to Next Keyboard Layout=Meta+Alt+K,Meta+Alt+K,Switch to Next Keyboard Layout
 _k_friendly_name=Keyboard Layout Switcher
 
+[com.anthropic.Claude]
+5F5C26123DA99685CF946F6139824784-Ctrl+Alt+Space=none,Ctrl+Alt+Space,Claude shortcut: Ctrl+Alt+Space
+_k_friendly_name=Claude
+
 [kmix]
 _k_friendly_name=Audio Volume
 decrease_microphone_volume=Microphone Volume Down,Microphone Volume Down,Decrease Microphone Volume
@@ -228,26 +232,26 @@ Cycle Overview Opposite=Cycle Overview
 Increase Opacity=Decrease Opacity
 MoveZoomLeft=MoveZoomRight
 MoveZoomUp=MoveZoomDown
-Switch One Desktop Down=Switch One Desktop Up
+Switch One Desktop Up=Switch One Desktop Down
 Switch One Desktop to the Left=Switch One Desktop to the Right
-Switch Window Down=Switch Window Up
 Switch Window Right=Switch Window Left
-Switch to Next Desktop=Switch to Previous Desktop
+Switch Window Up=Switch Window Down
 Switch to Next Screen=Switch to Previous Screen
-Switch to Screen Above=Switch to Screen Below
-Switch to Screen to the Right=Switch to Screen to the Left
-Walk Through Windows=Walk Through Windows (Reverse)
-Walk Through Windows Alternative (Reverse)=Walk Through Windows Alternative
-Walk Through Windows of Current Application=Walk Through Windows of Current Application (Reverse)
-Walk Through Windows of Current Application Alternative=Walk Through Windows of Current Application Alternative (Reverse)
+Switch to Previous Desktop=Switch to Next Desktop
+Switch to Screen Below=Switch to Screen Above
+Switch to Screen to the Left=Switch to Screen to the Right
+Walk Through Windows (Reverse)=Walk Through Windows
+Walk Through Windows Alternative=Walk Through Windows Alternative (Reverse)
+Walk Through Windows of Current Application (Reverse)=Walk Through Windows of Current Application
+Walk Through Windows of Current Application Alternative (Reverse)=Walk Through Windows of Current Application Alternative
 Window Grow Horizontal=Window Shrink Horizontal
-Window Lower=Window Raise
-Window One Desktop Down=Window One Desktop Up
+Window One Desktop Up=Window One Desktop Down
 Window One Desktop to the Right=Window One Desktop to the Left
 Window One Screen Up=Window One Screen Down
-Window One Screen to the Right=Window One Screen to the Left
-Window Pack Right=Window Pack Left
-Window Pack Up=Window Pack Down
+Window One Screen to the Left=Window One Screen to the Right
+Window Pack Down=Window Pack Up
+Window Pack Left=Window Pack Right
+Window Raise=Window Lower
 Window Shrink Vertical=Window Grow Vertical
 Window to Next Desktop=Window to Previous Desktop
 Window to Next Screen=Window to Previous Screen
@@ -320,6 +324,21 @@ switch to next activity=none,none,Switch to Next Activity
 switch to previous activity=none,none,Switch to Previous Activity
 toggle do not disturb=none,none,Toggle do not disturb
 
+[services][kde-hyde-launcher.desktop]
+_launch=Meta+Return
+
+[services][kde-hyde-next.desktop]
+_launch=Meta+Shift+D
+
+[services][kde-hyde-pick.desktop]
+_launch=Meta+Alt+W
+
+[services][kde-hyde-prev.desktop]
+_launch=Meta+Shift+A
+
+[services][kde-hyde-theme.desktop]
+_launch=Meta+Alt+T
+
 [services][kitty.desktop]
 _launch=Ctrl+Alt+T
 
@@ -328,6 +347,3 @@ _launch=Meta+Ctrl+T
 
 [services][org.kde.konsole.desktop]
 _launch=none
-
-[services][org.kde.krunner.desktop]
-_launch=Search\tAlt+Space\tAlt+F2\tMeta+Return

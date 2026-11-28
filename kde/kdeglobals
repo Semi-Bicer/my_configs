@@ -21,66 +21,66 @@ IntensityAmount=0
 IntensityEffect=0
 
 [Colors:Button]
-BackgroundAlternate=38,43,60
-BackgroundNormal=28,32,47
-DecorationFocus=0,141,248
-DecorationHover=0,215,235
+BackgroundAlternate=106,76,166
+BackgroundNormal=98,64,155
+DecorationFocus=146,122,194
+DecorationHover=146,122,194
 ForegroundActive=0,215,235
-ForegroundInactive=125,129,144
+ForegroundInactive=165,159,178
 ForegroundLink=0,146,255
 ForegroundNegative=255,39,63
 ForegroundNeutral=255,185,0
-ForegroundNormal=255,250,243
+ForegroundNormal=255,255,255
 ForegroundPositive=140,224,10
 ForegroundVisited=154,95,235
 
 [Colors:Complementary]
-BackgroundAlternate=21,24,35
-BackgroundNormal=13,15,24
-DecorationFocus=0,141,248
-DecorationHover=0,215,235
+BackgroundAlternate=80,36,130
+BackgroundNormal=31,15,63
+DecorationFocus=146,122,194
+DecorationHover=146,122,194
 ForegroundActive=0,215,235
-ForegroundInactive=125,129,144
+ForegroundInactive=165,159,178
 ForegroundLink=0,146,255
 ForegroundNegative=255,39,63
 ForegroundNeutral=255,185,0
-ForegroundNormal=255,250,243
+ForegroundNormal=255,255,255
 ForegroundPositive=140,224,10
 ForegroundVisited=154,95,235
 
 [Colors:Header]
-BackgroundAlternate=21,24,35
-BackgroundNormal=13,15,24
-DecorationFocus=0,141,248
-DecorationHover=0,215,235
+BackgroundAlternate=80,36,130
+BackgroundNormal=31,15,63
+DecorationFocus=146,122,194
+DecorationHover=146,122,194
 ForegroundActive=0,215,235
-ForegroundInactive=125,129,144
+ForegroundInactive=165,159,178
 ForegroundLink=0,146,255
 ForegroundNegative=255,39,63
 ForegroundNeutral=255,185,0
-ForegroundNormal=255,250,243
+ForegroundNormal=255,255,255
 ForegroundPositive=140,224,10
 ForegroundVisited=154,95,235
 
 [Colors:Header][Inactive]
-BackgroundAlternate=21,24,35
-BackgroundNormal=16,18,28
-DecorationFocus=0,141,248
-DecorationHover=0,215,235
+BackgroundAlternate=88,48,141
+BackgroundNormal=80,36,130
+DecorationFocus=146,122,194
+DecorationHover=146,122,194
 ForegroundActive=0,215,235
-ForegroundInactive=125,129,144
+ForegroundInactive=165,159,178
 ForegroundLink=0,146,255
 ForegroundNegative=255,39,63
 ForegroundNeutral=255,185,0
-ForegroundNormal=255,250,243
+ForegroundNormal=255,255,255
 ForegroundPositive=140,224,10
 ForegroundVisited=154,95,235
 
 [Colors:Selection]
-BackgroundAlternate=0,100,200
-BackgroundNormal=0,120,225
-DecorationFocus=0,215,235
-DecorationHover=0,215,235
+BackgroundAlternate=117,98,155
+BackgroundNormal=146,122,194
+DecorationFocus=146,122,194
+DecorationHover=146,122,194
 ForegroundActive=255,255,255
 ForegroundInactive=200,215,240
 ForegroundLink=255,217,100
@@ -91,51 +91,51 @@ ForegroundPositive=200,255,120
 ForegroundVisited=210,185,255
 
 [Colors:Tooltip]
-BackgroundAlternate=21,24,35
-BackgroundNormal=26,30,44
-DecorationFocus=0,141,248
-DecorationHover=0,215,235
+BackgroundAlternate=80,36,130
+BackgroundNormal=96,60,151
+DecorationFocus=146,122,194
+DecorationHover=146,122,194
 ForegroundActive=0,215,235
-ForegroundInactive=125,129,144
+ForegroundInactive=165,159,178
 ForegroundLink=0,146,255
 ForegroundNegative=255,39,63
 ForegroundNeutral=255,185,0
-ForegroundNormal=255,250,243
+ForegroundNormal=255,255,255
 ForegroundPositive=140,224,10
 ForegroundVisited=154,95,235
 
 [Colors:View]
-BackgroundAlternate=18,21,32
-BackgroundNormal=13,15,24
-DecorationFocus=0,141,248
-DecorationHover=0,215,235
+BackgroundAlternate=56,26,96
+BackgroundNormal=31,15,63
+DecorationFocus=146,122,194
+DecorationHover=146,122,194
 ForegroundActive=0,215,235
-ForegroundInactive=125,129,144
+ForegroundInactive=165,159,178
 ForegroundLink=0,146,255
 ForegroundNegative=255,39,63
 ForegroundNeutral=255,185,0
-ForegroundNormal=255,250,243
+ForegroundNormal=255,255,255
 ForegroundPositive=140,224,10
 ForegroundVisited=154,95,235
 
 [Colors:Window]
-BackgroundAlternate=21,24,35
-BackgroundNormal=16,18,28
-DecorationFocus=0,141,248
-DecorationHover=0,215,235
+BackgroundAlternate=88,48,141
+BackgroundNormal=80,36,130
+DecorationFocus=146,122,194
+DecorationHover=146,122,194
 ForegroundActive=0,215,235
-ForegroundInactive=125,129,144
+ForegroundInactive=165,159,178
 ForegroundLink=0,146,255
 ForegroundNegative=255,39,63
 ForegroundNeutral=255,185,0
-ForegroundNormal=255,250,243
+ForegroundNormal=255,255,255
 ForegroundPositive=140,224,10
 ForegroundVisited=154,95,235
 
 [General]
 BrowserApplication=brave-browser.desktop
-ColorScheme=ArgonautNord
-ColorSchemeHash=8c0a36c09b8756e6b5866b1c19fa942fe17e840f
+ColorScheme=WallbashB
+ColorSchemeHash=39bb974bcf952a0d6bbfe26d13d704c9bb291cd2
 TerminalApplication=kitty
 TerminalService=kitty.desktop
 
@@ -144,11 +144,12 @@ AnimationDurationFactor=0.25
 LookAndFeelPackage=org.kde.breezedark.desktop
 contrast=4
 frameContrast=0.2
+widgetStyle=kvantum
 
 [KFileDialog Settings]
 Allow Expansion=false
 Automatically select filename extension=true
-Breadcrumb Navigation=true
+Breadcrumb Navigation=false
 Decoration position=2
 Show Full Path=false
 Show Inline Previews=true
